@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Data Dispatch</title>
+  <meta name="description" content="Student projects from the Data Journalism course at the Hertie School, Berlin.">
+
+  <!-- Open Graph -->
+  <meta property="og:type"        content="website">
+  <meta property="og:title"       content="The Data Dispatch">
+  <meta property="og:description" content="Student projects from the Data Journalism course at the Hertie School, Berlin.">
+  <meta property="og:url"         content="https://data-journalism-26.github.io/">
+
+  <!-- Twitter card -->
+  <meta name="twitter:card"        content="summary_large_image">
+  <meta name="twitter:title"       content="The Data Dispatch">
+  <meta name="twitter:description" content="Student projects from the Data Journalism course at the Hertie School, Berlin.">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts are self-hosted (no requests to Google servers) for GDPR compliance -->
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="top-stripe" aria-hidden="true"></div>
+
+  <!-- ── Masthead ── -->
+  <header class="masthead" id="top">
+    <div class="container">
+      <div class="masthead-eyebrow">
+        <span>Berlin</span>
+        <span>Spring 2026</span>
+        <span>Data Journalism</span>
+      </div>
+      <h1 class="masthead-name">
+        <span class="mn-back" aria-hidden="true">The Data Dispatch</span>
+        <span class="mn-front">The Data Dispatch</span>
+      </h1>
+      <div class="masthead-slogan">Finest Data Journalism since 2026</div>
+    </div>
+  </header>
+
+  <!-- ── Sticky navigation — links populated by app.js ── -->
+  <nav class="top-nav" id="top-nav" aria-label="Section navigation">
+    <div class="top-nav-inner">
+      <a class="nav-brand" href="#top">The Data Dispatch</a>
+      <span class="nav-pipe" aria-hidden="true"></span>
+      <div class="nav-sections" id="nav-links" role="list"></div>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ── Featured stories (editor's picks) — rendered by app.js ── -->
+    <section class="featured-section" id="featured">
+      <div class="container">
+        <div class="picks-grid" id="picks-grid">
+          <p class="loading">Loading…</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Support / independence strip ── -->
+    <section class="support-section">
+      <div class="container">
+        <div class="support-note">
+          <h2>Independent &amp; student-run</h2>
+          <p>
+            The Data Dispatch is an independent project fueled by students of the Hertie School,
+            Berlin, and supported by Simon Munzert. <a href="#about">Read more about the project here →</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Search band ── -->
+    <div class="search-band">
+      <div class="container">
+        <div class="search-wrap">
+          <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+            viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input type="text" id="search-input" class="search-input"
+            placeholder="Search all stories…" autocomplete="off" spellcheck="false"
+            aria-label="Search stories">
+          <button class="search-clear" id="search-clear" hidden aria-label="Clear search">×</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Topic sections — rendered by app.js ── -->
+    <section class="topics-section">
+      <div class="container">
+        <div id="categories"></div>
+        <p id="no-results" class="no-results" hidden></p>
+      </div>
+    </section>
+
+    <!-- ── Authors — rendered by app.js ── -->
+    <section class="authors-section" id="authors">
+      <div class="container">
+        <h2 class="authors-heading">The Authors</h2>
+        <p class="authors-sub">The students behind The Data Dispatch</p>
+        <div class="authors-grid" id="authors-grid"></div>
+      </div>
+    </section>
+
+    <!-- ── About ── -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <h2 class="about-heading">About</h2>
+        <p class="about-text">
+          This website showcases work from the Data Journalism course at the Hertie School
+          in Berlin (Spring 2026). Students produced short takes — focused data journalism
+          pieces — and a final project over the course of the semester. The projects span
+          investigative data work, interactive visualizations, and explanatory journalism.
+        </p>
+        <p class="about-text">
+          The course was taught by Prof. Simon Munzert. Course materials are openly available on
+          <a href="https://github.com/data-journalism-26" target="_blank" rel="noopener noreferrer">GitHub</a>.
+          Each project is featured here with the explicit consent of its authors and remains
+          under their control.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <span class="footer-brand">The Data Dispatch</span>
+        <span class="footer-copy">Spring 2026 · Hertie School Data Science Lab, Berlin</span>
+      </div>
+      <hr class="rule rule--footer">
+      <details class="course-details">
+        <summary>About the course</summary>
+        <div class="course-details-body">
+          <p>
+            <a href="https://github.com/data-journalism-26" target="_blank" rel="noopener noreferrer">GRAD-E1493: Data Journalism</a>
+            is taught by Prof. Simon Munzert at the Hertie School, Berlin. Topics covered include
+            web scraping, survey analysis, maps and geodata, data visualization, and interactive graphics.
+          </p>
+        </div>
+      </details>
+
+      <nav class="footer-legal" aria-label="Legal">
+        <a href="impressum.html">Impressum</a>
+        <span aria-hidden="true">·</span>
+        <a href="datenschutz.html">Privacy / Datenschutz</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://github.com/data-journalism-26/data-journalism-26.github.io/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">License</a>
+      </nav>
+      <p class="footer-fineprint">
+        Website code is released under the MIT License. Individual projects remain the property
+        of their respective authors and are published with their consent; each project states its
+        own licensing terms.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

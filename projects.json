@@ -1,0 +1,546 @@
+[
+  {
+    "id": "elenadreyer-final",
+    "title": "The Quiet Record",
+    "subtitle": "How a Radar Satellite Tracks Russian Attacks on Ukraine's Power Grid",
+    "authors": [
+      "Elena Dreyer"
+    ],
+    "url": "https://elenaivadreyer.github.io/final-project/",
+    "repo": "https://github.com/data-journalism-26/final-project-elenadreyer",
+    "category": "conflict",
+    "tags": [
+      "satellite imagery",
+      "Ukraine",
+      "energy infrastructure",
+      "scrollytelling"
+    ],
+    "assignment": "final-project",
+    "editors_pick": true,
+    "thumbnail": "elena-dreyer.png",
+    "blurb": "Six hundred and ninety-three kilometres above the Earth, a European radar satellite passes over Ukraine every twelve days. It does not see in colour; it does not need daylight or clear skies. It sends out pulses of microwaves and listens for what comes back. Over the four years since Russia's full-scale invasion, those returning signals have built up a quiet, parallel record of a war that has been fought in part against an electricity grid, strike by strike, plant by plant.",
+    "image": "thumbnails-visuals/elenadreyer-final.jpg",
+    "image_pano": "thumbnails-stories/elena-dreyer-final-pano.png",
+    "image_square": "thumbnails-stories/elena-dreyer-final-square.png"
+  },
+  {
+    "id": "giorgio-final",
+    "title": "The Cyclone Harry on the Central Mediterranean Migration Route",
+    "subtitle": "When the weather and the crossings collide",
+    "authors": [
+      "Giorgio Coppola"
+    ],
+    "url": "https://data-journalism-26.github.io/final-project-giorgio_final/",
+    "repo": "https://github.com/data-journalism-26/final-project-giorgio_final",
+    "category": "migration",
+    "tags": [
+      "meteorology",
+      "Mediterranean",
+      "migration",
+      "ERA5",
+      "scrollytelling"
+    ],
+    "assignment": "final-project",
+    "editors_pick": false,
+    "thumbnail": "giorgio-coppola.png",
+    "blurb": "A storm sweeps the Central Mediterranean just as the boats push off from Libya. The story of the night the sea turned, rebuilt hour by hour.",
+    "image": "thumbnails-visuals/giorgio-final.jpg",
+    "image_pano": "thumbnails-stories/giorgio-coppola-final-pano.jpg",
+    "image_square": "thumbnails-stories/giorgio-coppola-final-square.jpg",
+    "lead": true
+  },
+  {
+    "id": "sophia-final",
+    "title": "Tracking Algerian Military Activity",
+    "subtitle": "The dataset nobody was meant to have",
+    "authors": [
+      "Sophia Hiss"
+    ],
+    "url": "https://data-journalism-26.github.io/final-project-sophiahiss4/",
+    "repo": "https://github.com/data-journalism-26/final-project-sophiahiss4",
+    "category": "migration",
+    "tags": [
+      "Algeria",
+      "military",
+      "web scraping",
+      "Arabic NLP",
+      "investigation"
+    ],
+    "assignment": "final-project",
+    "editors_pick": true,
+    "thumbnail": "sophia-hiss.png",
+    "blurb": "Algeria won't share its migration figures — so its own army's weekly bulletins became the source. Inside the making of a record built from scratch.",
+    "image": "thumbnails-visuals/sophia-final.jpg",
+    "image_pano": "thumbnails-stories/sophia-hiss-final-pano.jpg",
+    "image_square": "thumbnails-stories/sophia-hiss-final-square.jpg"
+  },
+  {
+    "id": "luca-final",
+    "title": "Through the Eye of the Needle",
+    "subtitle": "Where the planes go when the sky closes",
+    "authors": [
+      "Luca Vellage"
+    ],
+    "url": "https://lucavellage.github.io/caucasus-corridor-analysis/",
+    "repo": "https://github.com/data-journalism-26/final-project-luca-final",
+    "category": "conflict",
+    "tags": [
+      "aviation",
+      "GPS interference",
+      "ADS-B",
+      "Caucasus",
+      "scrollytelling"
+    ],
+    "assignment": "final-project",
+    "editors_pick": false,
+    "thumbnail": "luca-verona-vellage.png",
+    "blurb": "Regional conflicts have funneled the world's busiest air corridor into a single narrow passage. Nearly all flights between Europe and Asia now thread through the Caucasus - a geographic chokepoint located between war zones.",
+    "image": "thumbnails-visuals/luca-final.jpg",
+    "image_pano": "thumbnails-stories/luca-vellage-final-pano.jpg",
+    "image_square": "thumbnails-stories/luca-vellage-final-square.jpg",
+    "lead": true
+  },
+  {
+    "id": "chirag-final",
+    "title": "How Does an Election Forecast Model Work?",
+    "subtitle": "Everyone cites the forecast. Few know what's inside.",
+    "authors": [
+      "Chirag Ramesh"
+    ],
+    "url": "https://data-journalism-26.github.io/final-project-chirag_final/",
+    "repo": "https://github.com/data-journalism-26/final-project-chirag_final",
+    "category": "public-opinion",
+    "tags": [
+      "elections",
+      "forecasting",
+      "Germany",
+      "explainer",
+      "scrollytelling"
+    ],
+    "assignment": "final-project",
+    "editors_pick": false,
+    "thumbnail": "chirag-ramesh.png",
+    "blurb": "Open up an election model and watch it work, from raw polls to a seat-by-seat call. No statistics degree required.",
+    "image": "thumbnails-visuals/chirag-final.jpg",
+    "image_pano": "thumbnails-stories/chirag-ramesh-final-pano.png",
+    "image_square": null
+  },
+  {
+    "id": "lou-final",
+    "title": "Don't Trust the Polls. Don't Ignore Them Either.",
+    "subtitle": "Not crystal balls. Not noise, either.",
+    "authors": [
+      "Lou Caressa"
+    ],
+    "url": "https://data-journalism-26.github.io/final-project-lou_final/",
+    "repo": "https://github.com/data-journalism-26/final-project-lou_final",
+    "category": "public-opinion",
+    "tags": [
+      "polling",
+      "elections",
+      "Germany",
+      "explainer"
+    ],
+    "assignment": "final-project",
+    "editors_pick": true,
+    "thumbnail": "emma-lou-caressa.png",
+    "blurb": "Five things almost everyone gets wrong about election polls, cleared up with the numbers from Germany's last vote.",
+    "image": "thumbnails-visuals/lou-final.jpg",
+    "image_pano": "thumbnails-stories/lou-caressa-final-pano.png",
+    "image_square": null
+  },
+  {
+    "id": "oliver-final",
+    "title": "The Changing Face of Parliament",
+    "subtitle": "Who actually sits in the Bundestag?",
+    "authors": [
+      "Oliver Pollex"
+    ],
+    "url": "https://data-journalism-26.github.io/final-project-oliver_final/",
+    "repo": "https://github.com/data-journalism-26/final-project-oliver_final",
+    "category": "domestic-politics",
+    "tags": [
+      "Bundestag",
+      "demographics",
+      "representation",
+      "Germany"
+    ],
+    "assignment": "final-project",
+    "editors_pick": true,
+    "thumbnail": "oliver-pollex.png",
+    "blurb": "Seventy-five years of German politics told through the people in the room — their age, gender, faith, and where they came from.",
+    "image": "thumbnails-visuals/oliver-final.jpg",
+    "image_pano": "thumbnails-stories/oliver-final-pano.jpg",
+    "image_square": "thumbnails-stories/oliver-final-square.jpg"
+  },
+  {
+    "id": "aishwarya-final",
+    "title": "The Geography of Silence",
+    "subtitle": "Mapping the Spatial Architecture of Media Repression in Türkiye — a data-driven investigation into a decade of documented violations.",
+    "authors": [
+      "Aishwarya Sampath"
+    ],
+    "url": "https://data-journalism-26.github.io/final-project-aishwarya_final/",
+    "repo": "https://github.com/data-journalism-26/final-project-aishwarya_final",
+    "category": "domestic-politics",
+    "tags": [
+      "Turkey",
+      "press freedom",
+      "MapMF",
+      "scrollytelling"
+    ],
+    "assignment": "final-project",
+    "editors_pick": false,
+    "thumbnail": "aishwarya-sampath.png",
+    "blurb": "A decade of journalists detained, sued, and silenced across Türkiye, plotted on a single map. The geography of a slow crackdown.",
+    "image": "thumbnails-visuals/aishwarya-final.jpg",
+    "image_pano": null,
+    "image_square": null
+  },
+  {
+    "id": "leticia-xiaohan-final",
+    "title": "From Ice Cream to Politics",
+    "subtitle": "How Opinions Become Numbers",
+    "authors": [
+      "Leticia Figueiredo Collado",
+      "Xiaohan Wu"
+    ],
+    "url": "https://data-journalism-26.github.io/final-project-leticia-xiaohan-final/",
+    "repo": "https://github.com/data-journalism-26/final-project-leticia-xiaohan-final",
+    "category": "public-opinion",
+    "tags": [
+      "polling",
+      "methodology",
+      "explainer",
+      "interactive"
+    ],
+    "assignment": "final-project",
+    "editors_pick": false,
+    "thumbnail": "leticia-figueiredo-collado.png",
+    "blurb": "Answer a few questions about your favourite flavour and you'll never read an election poll the same way again. A playful guide to how opinions become numbers.",
+    "image": "thumbnails-visuals/leticia-xiaohan-final.jpg",
+    "lead": true,
+    "image_pano": "thumbnails-stories/leticia-xiaohan-final-pano.jpg",
+    "image_square": "thumbnails-stories/leticia-xiaohan-final-square.jpg"
+  },
+  {
+    "id": "bjarne-final",
+    "title": "Marco Polo was the First European to Describe Paper Money - See What it has Become Today",
+    "subtitle": "Watch your savings quietly melt",
+    "authors": [
+      "Bjarne Schinzel"
+    ],
+    "url": "https://data-journalism-26.github.io/final-project-bjarne_final/",
+    "repo": "https://github.com/data-journalism-26/final-project-bjarne_final",
+    "category": "economics",
+    "tags": [
+      "currency",
+      "inflation",
+      "video",
+      "Blender"
+    ],
+    "assignment": "final-project",
+    "editors_pick": false,
+    "thumbnail": "bjarne-schinzel.png",
+    "blurb": "Tuck cash under the mattress and time eats it alive. A scroll-driven essay on why money is such a bad place to store value.",
+    "image": "thumbnails-visuals/bjarne-final.jpg",
+    "image_pano": "thumbnails-stories/bjarne-schinzel-final-pano.png",
+    "image_square": "thumbnails-stories/bjarne-schinzel-final-square.png",
+    "lead": true
+  },
+  {
+    "id": "elena-m-final",
+    "title": "Are Data Centres Driving Up Your Electricity Bill?",
+    "subtitle": "The cloud has to live somewhere",
+    "authors": [
+      "Elena Murray"
+    ],
+    "url": "https://data-journalism-26.github.io/final-project-elena_m_final/",
+    "repo": "https://github.com/data-journalism-26/final-project-elena_m_final",
+    "category": "economics",
+    "tags": [
+      "data centres",
+      "electricity prices",
+      "Virginia",
+      "scrollytelling"
+    ],
+    "assignment": "final-project",
+    "editors_pick": true,
+    "thumbnail": "elena-murray.png",
+    "blurb": "The short answer: it depends. For residents in Virginia, home to the data centre capital of the world, higher costs are likely. Elsewhere, the picture is not as clear cut.",
+    "image": "thumbnails-visuals/elena-m-final.jpg",
+    "image_pano": "thumbnails-stories/elena-murray-final-pano.png",
+    "image_square": "thumbnails-stories/elena-murray-final-square.jpg"
+  },
+  {
+    "id": "giorgio-db2",
+    "title": "Remigrazione: How a Word Entered Italian Parliament",
+    "subtitle": "From the chat rooms to the chamber",
+    "authors": [
+      "Giorgio Coppola"
+    ],
+    "url": "https://data-journalism-26.github.io/data-bit-2-giorgio_2/",
+    "repo": "https://github.com/data-journalism-26/data-bit-2-giorgio_2",
+    "category": "domestic-politics",
+    "tags": [
+      "Italy",
+      "far right",
+      "parliament",
+      "text analysis"
+    ],
+    "assignment": "data-bit-2",
+    "editors_pick": false,
+    "thumbnail": "giorgio-coppola.png",
+    "blurb": "A word born on the far-right fringe now echoes through Italy's parliament. Tracing its climb, one mention at a time.",
+    "image": "thumbnails-visuals/giorgio-db2.jpg",
+    "image_pano": "thumbnails-stories/giorgio-coppola-db2-pano.jpg",
+    "image_square": "thumbnails-stories/giorgio-coppola-db2-square.jpg",
+    "lead": true
+  },
+  {
+    "id": "elenaiva-db1",
+    "title": "Neue Kaufprämie und Spritpreis-Schock: Kommt jetzt der E-Auto-Boom? (German)",
+    "subtitle": "Germany's EV registrations overtake petrol for the first time",
+    "authors": [
+      "Elena Dreyer"
+    ],
+    "url": "https://elenaivadreyer.github.io/data-bit-1/",
+    "repo": "https://github.com/data-journalism-26/data-bit-1-elena3er",
+    "category": "economics",
+    "tags": [
+      "Germany",
+      "electric vehicles",
+      "subsidies",
+      "fuel prices"
+    ],
+    "assignment": "data-bit-1",
+    "editors_pick": false,
+    "thumbnail": "elena-dreyer.png",
+    "blurb": "A new income-based purchase subsidy and record-high fuel prices pushed German electric-vehicle registrations past petrol cars for the first time in March 2026.",
+    "image_pano": "thumbnails-stories/elena-dreyer-db1-pano.png",
+    "image_square": "thumbnails-stories/elena-dreyer-db1-square.png"
+  },
+  {
+    "id": "leticia-xiaohan-db2",
+    "title": "The Wandering Riot",
+    "subtitle": "An interactive history of Berlin's May Day",
+    "authors": [
+      "Leticia Figueiredo Collado",
+      "Xiaohan Wu"
+    ],
+    "url": "https://data-journalism-26.github.io/data-bit-2-xiaohan_leticia_db2/",
+    "repo": "https://github.com/data-journalism-26/data-bit-2-xiaohan_leticia_db2",
+    "category": "berlin",
+    "tags": [
+      "Berlin",
+      "May Day",
+      "gentrification",
+      "scrollytelling",
+      "history"
+    ],
+    "assignment": "data-bit-2",
+    "editors_pick": true,
+    "thumbnail": "leticia-figueiredo-collado.png",
+    "blurb": " Berlin's May Day is often told as a Kreuzberg story. But for 40 years, it has been chasing the city's left-wing scene across neighborhoods — and the map of where it went is a map of who got displaced.",
+    "image": "thumbnails-visuals/leticia-xiaohan-db2.jpg",
+    "image_pano": "thumbnails-stories/leticia-xiaohan-db2-pano.jpg",
+    "image_square": "thumbnails-stories/leticia-xiaohan-db2-square.jpg"
+  },
+  {
+    "id": "luca-daniel-db1",
+    "title": "Collateral Airspace: How Modern Conflict Jams the Skies",
+    "subtitle": "Somewhere up there, GPS goes dark",
+    "authors": [
+      "Luca Vellage",
+      "Daniel Boppert"
+    ],
+    "url": "https://lucavellage.github.io/gnss-interference-analysis/",
+    "repo": "https://github.com/data-journalism-26/data-bit-1-luca-daniel",
+    "category": "conflict",
+    "tags": [
+      "GPS",
+      "jamming",
+      "aviation",
+      "ADS-B",
+      "scrollytelling"
+    ],
+    "assignment": "data-bit-1",
+    "editors_pick": true,
+    "thumbnail": "luca-verona-vellage.png",
+    "blurb": "Active conflict zones are shrinking civilian airspace - but beyond visible no-fly zones over battlefields, an invisible threat compounds the crisis. GPS interferences, a tool of modern defence, can render aircraft navigation systems unreliable far beyond the frontline.",
+    "image": "thumbnails-visuals/luca-daniel-db1.jpg",
+    "image_pano": "thumbnails-stories/luca-vellage-db1-pano.jpg",
+    "image_square": "thumbnails-stories/luca-vellage-db1-square.jpg"
+  },
+  {
+    "id": "leticia-xiaohan-db1",
+    "title": "Follow the sirens",
+    "subtitle": "Keeping track of the Berliner Feuerwehr activity near you",
+    "authors": [
+      "Leticia Figueiredo Collado",
+      "Xiaohan Wu"
+    ],
+    "url": "https://data-journalism-26.github.io/data-bit-1-leticia-xiaohan/",
+    "repo": "https://github.com/data-journalism-26/data-bit-1-leticia-xiaohan",
+    "category": "berlin",
+    "tags": [
+      "Berlin",
+      "emergency services",
+      "interactive",
+      "local data"
+    ],
+    "assignment": "data-bit-1",
+    "editors_pick": false,
+    "thumbnail": "leticia-figueiredo-collado.png",
+    "blurb": "Type in your Berlin neighbourhood and see how quickly the fire brigade would arrive — and how that stacks up against the rest of the city.",
+    "image": "thumbnails-visuals/leticia-xiaohan-db1.jpg",
+    "image_pano": "thumbnails-stories/leticia-xiaohan-db1-pano.jpg",
+    "image_square": "thumbnails-stories/leticia-xiaohan-db1-square.jpg",
+    "lead": true
+  },
+  {
+    "id": "lou-db1",
+    "title": "What puts a comedian on everyone's radar",
+    "subtitle": "Does the scandal stick, or the joke?",
+    "authors": [
+      "Lou Caressa"
+    ],
+    "url": "https://data-journalism-26.github.io/data-bit-1-lou/",
+    "repo": "https://github.com/data-journalism-26/data-bit-1-lou",
+    "category": "public-opinion",
+    "tags": [
+      "Wikipedia",
+      "comedy",
+      "attention",
+      "interactive"
+    ],
+    "assignment": "data-bit-1",
+    "editors_pick": false,
+    "thumbnail": "emma-lou-caressa.png",
+    "blurb": "When a comedian lands in the headlines, what kind of fame lasts? A trip through the traffic spikes on Wikipedia.",
+    "image": "thumbnails-visuals/lou-db1.jpg",
+    "image_pano": "thumbnails-stories/lou-caressa-db1-pano.jpeg",
+    "image_square": null
+  },
+  {
+    "id": "sophia-db1",
+    "title": "Inside Algeria's Migration Crackdown",
+    "subtitle": "The arrests Europe never sees",
+    "authors": [
+      "Sophia Hiss"
+    ],
+    "url": "https://data-journalism-26.github.io/data-bit-1-sophia/",
+    "repo": "https://github.com/data-journalism-26/data-bit-1-sophia",
+    "category": "migration",
+    "tags": [
+      "Algeria",
+      "migration",
+      "web scraping",
+      "scrollytelling"
+    ],
+    "assignment": "data-bit-1",
+    "editors_pick": false,
+    "thumbnail": "sophia-hiss.png",
+    "blurb": "They're printed every week in Algeria's own military bulletins. You just have to know where to look.",
+    "image": "thumbnails-visuals/sophia-db1.jpg",
+    "image_pano": "thumbnails-stories/sophia-hiss-db1-pano.jpg",
+    "image_square": "thumbnails-stories/sophia-hiss-db1-square.jpg"
+  },
+  {
+    "id": "sophia-db2",
+    "title": "Support for Democracy in the Arab World Persists",
+    "subtitle": "More than half still back it — in every survey wave since 2010",
+    "authors": [
+      "Sophia Hiss"
+    ],
+    "url": "https://data-journalism-26.github.io/data-bit-2-sophiahiss/",
+    "repo": "https://github.com/data-journalism-26/data-bit-2-sophiahiss",
+    "category": "public-opinion",
+    "tags": [
+      "Arab world",
+      "democracy",
+      "public opinion",
+      "Arab Barometer"
+    ],
+    "assignment": "data-bit-2",
+    "editors_pick": false,
+    "thumbnail": "sophia-hiss.png",
+    "blurb": "Despite wars, coups and crackdowns, more than half of people across 13 Arab countries still back democracy — in every single survey wave since 2010.",
+    "image_pano": "thumbnails-stories/sophia-hiss-db2-pano.jpg",
+    "image_square": "thumbnails-stories/sophia-hiss-db2-square.jpg"
+  },
+  {
+    "id": "oliver-db1",
+    "title": "Why You're Probably Not a Neutral Moderator",
+    "subtitle": "What you believe shapes what you'd delete",
+    "authors": [
+      "Oliver Pollex"
+    ],
+    "url": "https://data-journalism-26.github.io/data-bit-1-oliver/",
+    "repo": "https://github.com/data-journalism-26/data-bit-1-oliver",
+    "category": "public-opinion",
+    "tags": [
+      "content moderation",
+      "myside bias",
+      "experiment",
+      "cross-national"
+    ],
+    "assignment": "data-bit-1",
+    "editors_pick": false,
+    "thumbnail": "oliver-pollex.png",
+    "blurb": "An experiment across 10 countries and 150,000 judgments finds that your opinion on a topic predicts how you'd moderate it — far more than who you are.",
+    "image_pano": "thumbnails-stories/oliver-db1-pano.jpg",
+    "image_square": "thumbnails-stories/oliver-db1-square.jpg",
+    "image": null
+  },
+  {
+    "id": "oliver-farhan-db2",
+    "title": "Is an Indo-German Defence Partnership the Ultimate Trump Card?",
+    "subtitle": "Reading the Bundestag's growing gaze on India",
+    "authors": [
+      "Oliver Pollex",
+      "Farhan Shaikh"
+    ],
+    "url": "https://data-journalism-26.github.io/data-bit-2-oliver-farhan/",
+    "repo": "https://github.com/data-journalism-26/data-bit-2-oliver-farhan",
+    "category": "domestic-politics",
+    "tags": [
+      "Bundestag",
+      "India",
+      "defence",
+      "text analysis"
+    ],
+    "assignment": "data-bit-2",
+    "editors_pick": false,
+    "thumbnail": "oliver-pollex.png",
+    "blurb": "As Germany looks to hedge against Washington, India keeps surfacing in parliament. The case for an Indo-German defence partnership, traced through 25 years of Bundestag debate.",
+    "image_pano": "thumbnails-stories/oliver-db2-pano.jpg",
+    "image_square": "thumbnails-stories/oliver-db2-square.jpg",
+    "image": null
+  },
+  {
+    "id": "oliver-ujwal-db3",
+    "title": "Germany's Global Gaze",
+    "subtitle": "Which countries the Bundestag talks about, 2000–2025",
+    "authors": [
+      "Oliver Pollex",
+      "Ujwal Neethipudi"
+    ],
+    "url": "https://data-journalism-26.github.io/data-bit-3-oliver-ujwal/",
+    "repo": "https://github.com/data-journalism-26/data-bit-3-oliver-ujwal",
+    "category": "domestic-politics",
+    "tags": [
+      "Bundestag",
+      "foreign policy",
+      "text analysis",
+      "geopolitics"
+    ],
+    "assignment": "data-bit-3",
+    "editors_pick": false,
+    "thumbnail": "oliver-pollex.png",
+    "blurb": "Twenty-five years of parliamentary speeches, mapped by the nations they name — from the War on Terror to the war in Ukraine.",
+    "image_pano": null,
+    "image_square": null,
+    "image": null
+  }
+]
